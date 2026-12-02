@@ -1,0 +1,3 @@
+handrightbeta==8.7.1
+Pillow==10.4.0
+fonttools>=4.46,<5
